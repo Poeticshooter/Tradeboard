@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TradeBoard India — F&amp;O, Stock Boards, Order Blocks &amp; Paper Trading</title>
+<meta name="description" content="F&amp;O-first educational dashboard for Indian markets: bullish/bearish boards, order-block charts, payoff builder, paper trading. Delayed data, not investment advice.">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TradeBoard India">
+<meta property="og:title" content="TradeBoard India — F&amp;O &amp; Indian Stock Boards">
+<meta property="og:description" content="F&amp;O desk, bullish/bearish boards, order blocks, payoff builder, paper ₹10L. Educational, delayed data — not investment advice.">
+<meta property="og:image" content="https://tradeboard-india-zenith-reachers-group.vercel.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tradeboard-india-zenith-reachers-group.vercel.app/og.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"TradeBoard India","applicationCategory":"FinanceApplication","operatingSystem":"Web","description":"Educational F&O and Indian stock screening dashboard with delayed public data. F&O is high-risk. Not investment advice.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}
+</script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-fno" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 7v9M16 5v11"/><rect x="6" y="10" width="4" height="5" rx="1"/><rect x="14" y="8" width="4" height="6" rx="1"/></symbol><symbol id="i-board" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><path d="M14.5 19.5 17 16l2.5 2.5"/></symbol><symbol id="i-xray" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/><circle cx="16.5" cy="7.5" r="1" fill="currentColor"/><circle cx="7.5" cy="15.5" r="1" fill="currentColor"/></symbol><symbol id="i-screener" viewBox="0 0 24 24"><path d="M4 5h16l-6.2 7.2V19l-3.6-2v-4.8L4 5Z"/></symbol><symbol id="i-watch" viewBox="0 0 24 24"><path d="m12 4 2.3 4.9 5.4.7-4 3.7 1.1 5.3L12 16l-4.8 2.6 1.1-5.3-4-3.7 5.4-.7L12 4Z"/></symbol><symbol id="i-star-fill" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m12 4 2.3 4.9 5.4.7-4 3.7 1.1 5.3L12 16l-4.8 2.6 1.1-5.3-4-3.7 5.4-.7L12 4Z"/></symbol><symbol id="i-paper" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 10h17"/><circle cx="16.8" cy="15" r="1.1" fill="currentColor"/></symbol><symbol id="i-risk" viewBox="0 0 24 24"><path d="M12 3.5 5 6v5.5c0 4.4 3 7.4 7 9 4-1.6 7-4.6 7-9V6l-7-2.5Z"/><path d="m9 11.8 2.2 2.2L15.4 9.8"/></symbol><symbol id="i-learn" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.7A1.7 1.7 0 0 0 5 19.7V4.5Z"/><path d="M5 18.5A1.7 1.7 0 0 1 6.7 17H19v4H6.5A1.5 1.5 0 0 1 5 19.5v-1Z"/><path d="M9 8h6"/></symbol><symbol id="i-payoff" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M5 17h6l8-9"/><path d="M11 17v-4"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5v-5a6 6 0 0 1 12 0v5l1.5 3h-15L6 16.5Z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 21 19.5H3L12 4Z"/><path d="M12 10v4.2"/><circle cx="12" cy="17.2" r=".9" fill="currentColor"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3.8V8h-4.2"/></symbol><symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path fill="currentColor" stroke="none" d="M12 3.5a8.5 8.5 0 0 1 0 17Z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="m6.5 15 4-4.5 3 2.5 4.5-5.5"/><path d="M14.8 7.5H18V11"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 4 8.5 4.2L12 12.4 3.5 8.2 12 4Z"/><path d="m4.8 12.6 7.2 3.6 7.2-3.6"/><path d="m4.8 16.4 7.2 3.6 7.2-3.6"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4.5 18a8.5 8.5 0 1 1 15 0"/><path d="m12 14.5 4-4.5"/><circle cx="12" cy="14.5" r="1.4"/></symbol><symbol id="i-sector" viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-8V4Z"/><path d="M15 3.2A8 8 0 0 1 20.8 9H15V3.2Z"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 13.2h5L9.5 21 18 10.5h-5.2L13 3Z"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.4 2.6 2.6 5-5.4"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-journal" viewBox="0 0 24 24"><rect x="5.5" y="3.5" width="13" height="17" rx="2"/><path d="M9 8.5h6M9 12h6M9 15.5h3.5"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M4 17 9.5 10l3.5 3L19 5.5"/><path d="M14.5 5.5H19V10"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M4 7l5.5 7 3.5-3 6 7.5"/><path d="M14.5 18.5H19V14"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12"/><path d="M12 6 6 7m6-1 6 1"/><path d="m6 7-2.5 5a3.4 3.4 0 0 0 5 0L6 7Zm12 0-2.5 5a3.4 3.4 0 0 0 5 0L18 7Z"/></symbol><symbol id="i-data" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></symbol></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/fno" aria-label="TradeBoard India home">
+    <img src="logo.svg" alt="" width="36" height="36"><span id="brandName">TradeBoard <em>India</em></span>
+  </a>
+  <div class="ticker" id="ticker" aria-label="Market indices ticker"><span class="muted">Loading indices…</span></div>
+  <div class="top-actions">
+    <div class="auth-area" id="authArea"><button class="btn sm auth-btn" data-open-auth>Login / Sign up</button></div>
+    <span class="badge warn" title="Prices are delayed public data, not live exchange feeds"><svg class="ic sm" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>DELAYED</span>
+    <button class="icon-btn" id="refreshBtn" aria-label="Refresh market data" title="Refresh"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-refresh"/></svg></button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle light and dark theme" title="Theme"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-theme"/></svg></button>
+  </div>
+</header>
+
+<nav class="sidenav" aria-label="Primary">
+  <a href="#/fno" data-route="fno"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fno"/></svg></span>F&amp;O</a>
+  <a href="#/board" data-route="board"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-board"/></svg></span>Board</a>
+  <a href="#/screener" data-route="screener"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-screener"/></svg></span>Screener</a>
+  <a href="#/watchlist" data-route="watchlist"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-watch"/></svg></span>Watchlist</a>
+  <a href="#/paper" data-route="paper"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-paper"/></svg></span>Paper</a>
+  <a href="#/tools" data-route="tools"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-risk"/></svg></span>Tools</a>
+  <a href="#/learn" data-route="learn"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-learn"/></svg></span>Learn</a>
+  <div class="side-note"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-risk"/></svg><b>F&amp;O is high-risk.</b><span>Educational · delayed data · not advice.</span></div>
+</nav>
+
+<main id="main" tabindex="-1">
+  <h1 class="sr-only">TradeBoard India — F&amp;O and Indian stock screening dashboard</h1>
+  <div id="app" aria-live="polite"></div>
+  <footer class="footer">
+    <div class="disclaimer-panel" role="note">
+      <span class="disc-ic"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg></span>
+      <div>
+        <p class="disc-title">F&amp;O is high-risk. Educational tool · delayed data · not investment advice.</p>
+        <p><strong>Disclaimer:</strong> Scores are screening formulas, not buy/sell recommendations. Live OI/option-chain data needs a licensed feed and is never fabricated here; Black-Scholes figures are estimates. Paper trading uses virtual money — no real orders. Verify prices, lot sizes and margins with your broker/exchange before any decision.</p>
+      </div>
+    </div>
+    <p class="muted foot-meta">With an account, watchlist, alerts and paper portfolio save to the database; as a guest, only in this browser. Trading involves risk of loss — do your own research.</p>
+  </footer>
+</main>
+
+<nav class="bottomnav" aria-label="Mobile primary">
+  <a href="#/fno" data-route="fno"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-fno"/></svg></span>F&amp;O</a>
+  <a href="#/board" data-route="board"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-board"/></svg></span>Board</a>
+  <a href="#/screener" data-route="screener"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-screener"/></svg></span>Screen</a>
+  <a href="#/watchlist" data-route="watchlist"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-watch"/></svg></span>Watch</a>
+  <a href="#/paper" data-route="paper"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-paper"/></svg></span>Paper</a>
+  <a href="#/tools" data-route="tools"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-risk"/></svg></span>Tools</a>
+  <a href="#/learn" data-route="learn"><span class="nav-ic"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-learn"/></svg></span>Learn</a>
+</nav>
+
+<div id="toasts" aria-live="assertive"></div>
+<div id="modalRoot"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

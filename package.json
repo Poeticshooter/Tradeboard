@@ -1,0 +1,23 @@
+{
+  "description": "TradeBoard India — an educational Indian stock dashboard with delayed market data. Not financial advice.",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "stocks",
+    "nse",
+    "india",
+    "dashboard",
+    "education"
+  ],
+  "license": "UNLICENSED",
+  "name": "tradeboard-india",
+  "private": true,
+  "scripts": {
+    "check": "for f in api/*.js lib/*.js public/*.js scripts/*.js tests/*.js; do [ -e \"$f\" ] || continue; echo \"check $f\"; node --check \"$f\" || exit 1; done; echo 'Syntax OK'",
+    "dev": "node scripts/dev-server.js",
+    "start": "node scripts/dev-server.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "version": "0.1.0"
+}

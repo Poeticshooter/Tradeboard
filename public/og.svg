@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="TradeBoard India">
+<defs><linearGradient id="ogbg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#132238"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#ogbg)"/>
+<g stroke="#1d3252"><path d="M0 126h1200M0 252h1200M0 378h1200M0 504h1200M200 0v630M400 0v630M600 0v630M800 0v630M1000 0v630"/></g>
+<image href="logo.svg" x="72" y="72" width="96" height="96"/>
+<text x="192" y="140" font-family="system-ui,sans-serif" font-size="54" font-weight="800" fill="#e8eef5">TradeBoard <tspan fill="#f5c542">India</tspan></text>
+<text x="74" y="268" font-family="system-ui,sans-serif" font-size="46" font-weight="750" fill="#e8eef5">F&amp;O desk. Bullish / bearish boards.</text>
+<text x="74" y="330" font-family="system-ui,sans-serif" font-size="46" font-weight="750" fill="#e8eef5">Order blocks. Paper trading.</text>
+<g font-family="system-ui,sans-serif" font-size="25" font-weight="700">
+<rect x="74" y="386" width="212" height="52" rx="26" fill="#16263f" stroke="#f5c542"/><text x="100" y="421" fill="#f5c542">104 stocks</text>
+<rect x="306" y="386" width="250" height="52" rx="26" fill="#16263f" stroke="#22c55e"/><text x="332" y="421" fill="#22c55e">Paper Rs 10L</text>
+<rect x="576" y="386" width="262" height="52" rx="26" fill="#16263f" stroke="#4da3ff"/><text x="602" y="421" fill="#4da3ff">Delayed data</text></g>
+<text x="74" y="530" font-family="system-ui,sans-serif" font-size="27" fill="#94a7bb">Educational tool. F&amp;O is high-risk. Not investment advice.</text>
+<g stroke-linecap="round"><rect x="872" y="330" width="240" height="74" rx="8" fill="rgba(34,197,94,.18)" stroke="#22c55e" stroke-dasharray="7 6"/>
+<line x1="916" y1="360" x2="916" y2="500" stroke="#22c55e" stroke-width="7"/><rect x="896" y="400" width="40" height="72" rx="6" fill="#22c55e"/>
+<line x1="1000" y1="300" x2="1000" y2="460" stroke="#f0524f" stroke-width="7"/><rect x="980" y="336" width="40" height="84" rx="6" fill="#f0524f"/>
+<line x1="1084" y1="210" x2="1084" y2="392" stroke="#22c55e" stroke-width="7"/><rect x="1064" y="252" width="40" height="96" rx="6" fill="#22c55e"/>
+<path d="M856 512 L972 440 L1032 468 L1124 330" fill="none" stroke="#f5c542" stroke-width="10"/>
+<path d="M1092 326h34v34" fill="none" stroke="#f5c542" stroke-width="10"/></g></svg>

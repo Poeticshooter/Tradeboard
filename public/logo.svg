@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TradeBoard India logo">
+<defs><linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#16263f"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+<linearGradient id="arl" x1="0" y1="1" x2="1" y2="0">
+<stop offset="0" stop-color="#f5c542"/><stop offset="1" stop-color="#ffd97a"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#bgl)"/>
+<g transform="translate(0 0) scale(1.0)">
+<g stroke="#22395c" stroke-width="1"><path d="M8 20h48M8 32h48M8 44h48M20 8v48M32 8v48M44 8v48"/></g>
+<g stroke-linecap="round">
+<line x1="17" y1="30" x2="17" y2="50" stroke="#22c55e" stroke-width="2.6"/>
+<rect x="12.5" y="36" width="9" height="11" rx="1.8" fill="#22c55e"/>
+<line x1="32" y1="22" x2="32" y2="44" stroke="#f0524f" stroke-width="2.6"/>
+<rect x="27.5" y="27" width="9" height="12" rx="1.8" fill="#f0524f"/>
+<line x1="47" y1="12" x2="47" y2="36" stroke="#22c55e" stroke-width="2.6"/>
+<rect x="42.5" y="18" width="9" height="13" rx="1.8" fill="#22c55e"/>
+<path d="M9 52 L26 42 L36 46 L55 24" fill="none" stroke="url(#arl)" stroke-width="3.6"/>
+<path d="M46.5 23.5h8.5v8.5" fill="none" stroke="url(#arl)" stroke-width="3.6"/>
+</g></g></svg>
